@@ -2,7 +2,7 @@
 
 ## Bilan du projet
 
-SSH (*Secure Shell*) est un protocole réseau qui permet d'établir une connexion sécurisée entre un client et un serveur.
+SSH (*Secure SHell*) est un protocole réseau qui permet d'établir une connexion sécurisée entre un client et un serveur.
 
 Il est notamment utilisé pour administrer des machines à distance, exécuter des commandes et transférer des fichiers.
 
