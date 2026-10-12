@@ -2,7 +2,7 @@
 
 ## 1. Présentation
 
-SSH signifie **Secure Shell**. C'est un protocole réseau permettant de se connecter à un serveur distant de manière sécurisée.
+SSH (*Secure Shell*) est un protocole réseau permettant de se connecter à un serveur distant de manière sécurisée.
 
 Il permet :
 - D'administrer un serveur à distance.
@@ -21,7 +21,7 @@ SSH utilise généralement le port TCP `22`.
 | Serveur SSH | Machine distante qui reçoit la demande |
 | `sshd` | Service SSH côté serveur |
 | Clé privée utilisateur | Permet au client de prouver son identité |
-| Clé publique utilisateur | Permet de vérifier cette preuve |
+| Clé publique utilisateur | Permet au serveur de vérifier cette preuve |
 | Clé d'hôte | Permet au client de vérifier l'identité du serveur |
 | Chiffrement | Protège les communications |
 
@@ -37,17 +37,13 @@ SSH utilise généralement le port TCP `22`.
 
 ## 4. Schéma de fonctionnement SSH
 
-Le schéma suivant représente les échanges entre le client et le serveur, les clés cryptographiques et les différentes étapes de connexion.
-
-![Schéma de fonctionnement SSH](https://raw.githubusercontent.com/TON-PSEUDO/TON-DEPOT/main/ssh-connexion.svg)
+![Schéma de fonctionnement SSH](https://raw.githubusercontent.com/kissoulilice-maker/Protocole-SSH/main/ssh-connexion.svg)
 
 ## 5. Explication du schéma
 
 ### Étape 1 : demande de connexion
 
 Le client contacte le serveur distant à l'aide d'une commande SSH.
-
-Exemple :
 
 ```bash
 ssh utilisateur@192.168.1.100
@@ -67,7 +63,7 @@ Cet échange permet d'établir un secret partagé utilisé pour protéger la ses
 
 Le client vérifie l'identité du serveur grâce à sa clé d'hôte.
 
-Lors d'une première connexion, il faut vérifier l'empreinte de cette clé par un moyen fiable.
+Lors d'une première connexion, l'empreinte de cette clé doit être vérifiée par un moyen fiable.
 
 ### Étape 4 : authentification du client
 
