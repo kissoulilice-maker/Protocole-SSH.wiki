@@ -2,7 +2,7 @@
 
 ## 1. Présentation
 
-SSH (*Secure Shell*) est un protocole réseau permettant de se connecter à un serveur distant de manière sécurisée.
+SSH (*Secure SHell*) est un protocole réseau permettant de se connecter à un serveur distant de manière sécurisée.
 
 Il permet :
 - D'administrer un serveur à distance.
