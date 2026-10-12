@@ -34,7 +34,7 @@ Le port utilisé par défaut est le port TCP `22`.
 
 Le schéma SVG représente les échanges entre le client et le serveur.
 
-![Schéma de connexion SSH](ssh-connexion.svg)
+![Schéma de fonctionnement SSH](ssh-connexion.svg)
 
 Le fichier `ssh-connexion.svg` doit être présent dans le dépôt Wiki pour que cette image s'affiche avec ce chemin relatif.
 
